@@ -6,11 +6,9 @@ Portfolio: https://han090-cs.github.io/
 
 ## Reports
 
-| Report | Data | Headline result |
-|---|---|---|
-| [Students' AI Usage and Academic Performance](students-ai-usage/) | Kaggle dataset, 100 students | AI use is associated with **+9.85 points** average score improvement (95% CI 8.7–11.0, p < 0.05) |
-| [Global AI Jobs Market 2026](global-ai-jobs-2026/) | Kaggle dataset, 5,000 job postings × 37 variables | Experience, not education, drives AI salaries — executive roles average **4.7×** entry level |
-| [Myanmar Facebook Comment Emotion Dataset](myanmar-comment-emotion/) | 54,857 collected Myanmar-language comments | A purpose-built Burmese emotion-analysis dataset (methodology report; raw comments are not published) |
-| [Adolescent Social Media, Sleep & Mental Health — CDC YRBS 2023 EDA](cdc-yrbs-2023-eda/) | CDC YRBS 2023, 20,103 U.S. high school students | Sleep deprivation is more strongly associated with poor mental health (OR = 2.11) than frequent social media use (OR = 1.77) |
+- **[Students' AI Usage and Academic Performance](students-ai-usage/)** — Kaggle dataset, 100 students. AI use is associated with **+9.85 points** average score improvement (95% CI 8.7–11.0, p < 0.05).
+- **[Global AI Jobs Market 2026](global-ai-jobs-2026/)** — Kaggle dataset, 5,000 job postings × 37 variables. Experience, not education, drives AI salaries — executive roles average **4.7×** entry level.
+- **[Myanmar Facebook Comment Emotion Dataset](myanmar-comment-emotion/)** — 54,857 collected Myanmar-language comments. A purpose-built Burmese emotion-analysis dataset (methodology report; raw comments are not published).
+- **[Adolescent Social Media, Sleep & Mental Health — CDC YRBS 2023 EDA](cdc-yrbs-2023-eda/)** — CDC YRBS 2023, 20,103 U.S. high school students. Sleep deprivation is more strongly associated with poor mental health (OR = 2.11) than frequent social media use (OR = 1.77).
 
 Each folder contains the full report. Numbers are taken from the original analysis files.
