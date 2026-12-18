@@ -38,7 +38,7 @@ The results show association, not proof of causation — whether the gain is rea
 
 Descriptive statistics, boxplots/histograms, group comparisons by education level, tool and purpose, and regression analysis with confidence intervals.
 
-![Result chart](students.png)
+![AI users vs non-users: +9.85 points score improvement, 95% CI 8.7 to 11.0](students.png)
 
 
 ## My opinion
