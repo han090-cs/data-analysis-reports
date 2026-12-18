@@ -37,3 +37,10 @@ The results show association, not proof of causation — whether the gain is rea
 ## Methods
 
 Descriptive statistics, boxplots/histograms, group comparisons by education level, tool and purpose, and regression analysis with confidence intervals.
+
+![Result chart](students.png)
+
+
+## My opinion
+
+ကျွန်တော်ကတော့ ဒီလိုထင်ပါတယ် — the +9.85 points looks big, but I would not trust it too much yet. Only 100 students, and the ones who use AI might already be the more motivated ones. That part we cannot separate with this data. What I do believe is the pattern at the bottom: students who started below 60 gained the most. That matches what I see around me — AI helps most when you are stuck and have nobody to ask. Next time I want a bigger sample and, if possible, the same students tracked over a full term, not just before/after scores.
