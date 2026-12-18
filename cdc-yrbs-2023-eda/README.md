@@ -3,7 +3,7 @@
 **Dataset:** CDC National Youth Risk Behavior Survey (YRBS) 2023
 **Sample:** N = **20,103** U.S. high school students (Grades 9–12), complex survey design (`survey_weight`, `stratum`, `psu`)
 
-Full analysis notebook: [`yrbs2023_complete_eda.ipynb`](yrbs2023_complete_eda.ipynb)
+Full analysis notebook: [`yrbs2023_complete_eda.ipynb`](yrbs2023_complete_eda.ipynb) — note: the notebook reads a local `student_health_yrbs2023-selected-columns.csv` extract, which is not included in this repository, and is committed without cell outputs; the findings below are the recorded results.
 
 ## Roadmap
 
@@ -35,7 +35,7 @@ Full analysis notebook: [`yrbs2023_complete_eda.ipynb`](yrbs2023_complete_eda.ip
 
 Python — pandas, numpy, scipy, matplotlib, seaborn. Survey-weighted prevalence estimates throughout.
 
-![Result chart](yrbs.png)
+![Poor mental health by social media frequency, from 15.5% for non-users to 33.1% for more-than-once-an-hour users](yrbs.png)
 
 
 ## My opinion
