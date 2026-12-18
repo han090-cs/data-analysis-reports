@@ -34,3 +34,10 @@ Full analysis notebook: [`yrbs2023_complete_eda.ipynb`](yrbs2023_complete_eda.ip
 ## Tools
 
 Python — pandas, numpy, scipy, matplotlib, seaborn. Survey-weighted prevalence estimates throughout.
+
+![Result chart](yrbs.png)
+
+
+## My opinion
+
+ကျွန်တော်ကတော့ ဒီလိုထင်ပါတယ် — I started this expecting social media to be the main villain. The data said otherwise. Sleep mattered more: OR 2.11 against 1.77, and well-rested students barely showed the social media effect at all (+1.4 points vs +13.1 for the sleep-deprived). That changed how I think about my own phone use at night, honestly. The limit I keep in mind: this is survey data, one snapshot, and "poor mental health" is self-reported. Still, if I had to give one piece of advice from 20,103 students, it would be boring and true — sleep first.
