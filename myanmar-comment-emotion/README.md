@@ -23,7 +23,7 @@ Public emotion-analysis datasets barely cover Burmese. Myanmar-language social m
 
 The dataset supports Burmese emotion classification experiments and descriptive analysis of how Myanmar users express emotion online. A first analysis notebook exists locally; findings will be published here as summary reports (aggregates only, no raw comments).
 
-![Result chart](emotion.png)
+![Myanmar comment emotion dataset size: 54,857 comments, collection paused](emotion.png)
 
 
 ## My opinion
