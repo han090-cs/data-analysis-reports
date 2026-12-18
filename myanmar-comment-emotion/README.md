@@ -22,3 +22,10 @@ Public emotion-analysis datasets barely cover Burmese. Myanmar-language social m
 ## Use
 
 The dataset supports Burmese emotion classification experiments and descriptive analysis of how Myanmar users express emotion online. A first analysis notebook exists locally; findings will be published here as summary reports (aggregates only, no raw comments).
+
+![Result chart](emotion.png)
+
+
+## My opinion
+
+ကျွန်တော်ကတော့ ဒီလိုထင်ပါတယ် — collecting this dataset taught me more than analysing it. Burmese comments are messy: mixed English, creative spelling, sarcasm everywhere. Any emotion classifier trained on clean translated data will fail on this, and that is exactly why I wanted local data first. The weak point is clear to me too — a few very active authors dominate some topics, so I cannot claim this represents "Myanmar Facebook" as a whole. Collection is paused for now. When I restart, I want more pages and more balance before I train anything serious on it.
