@@ -11,4 +11,4 @@ Portfolio: https://han090-cs.github.io/
 - **[Myanmar Facebook Comment Emotion Dataset](myanmar-comment-emotion/)** — 54,857 collected Myanmar-language comments. A purpose-built Burmese emotion-analysis dataset (methodology report; raw comments are not published).
 - **[Adolescent Social Media, Sleep & Mental Health — CDC YRBS 2023 EDA](cdc-yrbs-2023-eda/)** — CDC YRBS 2023, 20,103 U.S. high school students. Sleep deprivation is more strongly associated with poor mental health (OR = 2.11) than frequent social media use (OR = 1.77).
 
-Each folder contains the full report. Numbers are taken from the original analysis files.
+Each folder contains the report and a summary chart; the CDC YRBS folder also includes the analysis notebook. Numbers are taken from the original analysis files.
