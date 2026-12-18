@@ -43,4 +43,4 @@ By contrast, mean salary for PhD-required postings is $160,184 versus $157,169 f
 
 ## My opinion
 
-ကျွန်တော်ကတော့ ဒီလိုထင်ပါတယ် — experience beating education is the finding I keep coming back to. A PhD earning the same as a Bachelor's degree holder surprised our whole group. But honestly, some of these numbers look too clean, and the near-zero correlations make me think the dataset may be partly synthetic. So I treat the direction as believable and the exact dollars as not. For my own career the lesson is simple anyway: build real projects and show them. That is partly why this portfolio exists.
+In my opinion — experience beating education is the finding I keep coming back to. A PhD earning the same as a Bachelor's degree holder surprised our whole group. But honestly, some of these numbers look too clean, and the near-zero correlations make me think the dataset may be partly synthetic. So I treat the direction as believable and the exact dollars as not. For my own career the lesson is simple anyway: build real projects and show them. That is partly why this portfolio exists.
