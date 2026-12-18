@@ -37,3 +37,10 @@ This report analyzes the "Global AI Jobs 2026" dataset (**5,000 job postings, 37
 Mean salary rises steeply with experience: Entry $74,286 (n = 485), Mid $109,656, Senior $156,036, Lead $218,004, Executive $347,623 (n = 274). The overall salary distribution is right-skewed (mean $158,180 > median $141,886, SD $78,886), driven by the executive tail.
 
 By contrast, mean salary for PhD-required postings is $160,184 versus $157,169 for Bachelor's-required postings — not statistically significant (t = 0.81, p = 0.416). Experience produces a 4.7× gap while education produces a statistically indistinguishable one.
+
+![Result chart](aijobs.png)
+
+
+## My opinion
+
+ကျွန်တော်ကတော့ ဒီလိုထင်ပါတယ် — experience beating education is the finding I keep coming back to. A PhD earning the same as a Bachelor's degree holder surprised our whole group. But honestly, some of these numbers look too clean, and the near-zero correlations make me think the dataset may be partly synthetic. So I treat the direction as believable and the exact dollars as not. For my own career the lesson is simple anyway: build real projects and show them. That is partly why this portfolio exists.
