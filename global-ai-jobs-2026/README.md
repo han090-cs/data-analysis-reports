@@ -2,11 +2,13 @@
 
 **Salary Patterns, Work Modes, and Market Structure** — October 2026, Version 3.0
 
-Ace of Data — Data Analysis and Machine Learning, Batch 1 (group project)
+Ace of Data — Fundamental Statistics for Data Era (group project)
+
+Authors: Han Sis, Ei Thinzar Swe, Emily Khaing, Aung khant Zaw, Seng Hom Leng
 
 ## Executive summary
 
-This report analyzes the "Global AI Jobs 2026" dataset (**5,000 job postings, 37 variables**) to answer four questions: does education or experience drive AI salaries, does remote work improve satisfaction, and does gender diversity vary by region?
+This report analyzes the "Global AI Jobs 2026" dataset (**5,000 job postings, 37 variables**) to answer three questions: does education or experience drive AI salaries, does remote work improve satisfaction, and does gender diversity vary by region?
 
 ### Key findings
 
@@ -38,7 +40,7 @@ Mean salary rises steeply with experience: Entry $74,286 (n = 485), Mid $109,656
 
 By contrast, mean salary for PhD-required postings is $160,184 versus $157,169 for Bachelor's-required postings — not statistically significant (t = 0.81, p = 0.416). Experience produces a 4.7× gap while education produces a statistically indistinguishable one.
 
-![Result chart](aijobs.png)
+![Mean AI job salary by experience level: entry $74k to executive $348k](aijobs.png)
 
 
 ## My opinion
