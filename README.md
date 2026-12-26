@@ -11,6 +11,5 @@ Portfolio: https://han090-cs.github.io/
 - **[Myanmar Facebook Comment Emotion Dataset](myanmar-comment-emotion/)** — 54,857 collected Myanmar-language comments. A purpose-built Burmese emotion-analysis dataset (methodology report; raw comments are not published).
 - **[Chocolate Sales — EDA Practice Report](chocolate-sales-eda/)** — practice dataset, 1,094 orders. **Not real sales data**: Boxes vs Amount correlation is -0.0188 and every Amount is divisible by 7.
 - **[Adolescent Social Media, Sleep & Mental Health — CDC YRBS 2023 EDA](cdc-yrbs-2023-eda/)** — CDC YRBS 2023, 20,103 U.S. high school students. Sleep deprivation is more strongly associated with poor mental health (OR = 2.11) than frequent social media use (OR = 1.77).
-- **[Earthquakes in Japan — EDA report](earthquake-japan/)** — USGS data through 26 December 2026, 15,895 earthquakes magnitude 4.5+. 2011 Tohoku (9.1) dominates the yearly counts.
 
 Each folder contains the report and a summary chart; the CDC YRBS folder also includes the analysis notebook. Numbers are taken from the original analysis files.
